@@ -195,7 +195,7 @@ export const EPSON_PRICING_TIERS: PricingTier[] = [
   {
     id: "3-year",
     name: "3-Year Protection Plan",
-    price: "479.99",
+    price: "359.99",
     subtext: "Billed terms complete upfront",
     moduleHeader: "Core IP & Endpoint Defense Module",
     features: [
@@ -214,7 +214,7 @@ export const EPSON_PRICING_TIERS: PricingTier[] = [
   {
     id: "5-year",
     name: "5-Year Protection Plan",
-    price: "639.99",
+    price: "469.99",
     subtext: "Optimal long-term commercial value",
     moduleHeader: "Everything in the 3-Year Plan, plus:",
     recommended: true,
@@ -232,7 +232,7 @@ export const EPSON_PRICING_TIERS: PricingTier[] = [
   {
     id: "lifetime",
     name: "Lifetime Access Plan",
-    price: "719.99",
+    price: "599.99",
     subtext: "Continuous hardware lifespan deployment",
     moduleHeader: "Everything in the 5-Year Plan, plus:",
     features: [
